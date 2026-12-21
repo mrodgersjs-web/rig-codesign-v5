@@ -1,0 +1,12 @@
+{
+  "gate_d": {
+    "send_executed": false,
+    "status": "DRAFT_ONLY_AWAITING_APPROVAL"
+  },
+  "goal": "public v1 workflow",
+  "layer": "09_gate_d_release",
+  "mode": "HUMAN_GATE",
+  "order": 9,
+  "prev_hash": "4faed3e6e783e2778980fd6b0a4a9424080dbb6d39ec9f8e3cd80b4cfb13356d",
+  "sha256": "0d1afac48d2445fa952e950b07aab1f8ca8ad53e66e1d7e0810fcdf09cf86095"
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": "rig.codesign_v5.path_contract.v1",
+  "version": "1.0.0",
+  "strict_order": true,
+  "block_on_failed_check": true,
+  "layers": [
+    {
+      "order": 0,
+      "id": "00_intent_onboarding",
+      "title": "Intent, Goal Spec & Preflight Check",
+      "mode": "A1",
+      "job": "Validate goal, exclusions, skill contracts, and clean environment.",
+      "contract": "00_intent_onboarding/CONTEXT.md",
+      "check": "00_intent_onboarding/out/check.md"
+    },
+    {
+      "order": 1,
+      "id": "01_osint_harvest",
+      "title": "OSINT Harvest, License Gate & Cache",
+      "mode": "A1",
+      "job": "Collect evidence with ISO dates, SPDX fail-closed gating, and dual SHA-256 cache.",
+      "contract": "01_osint_harvest/CONTEXT.md",
+      "check": "01_osint_harvest/out/check.md"
+    },
+    {
+      "order": 2,
+      "id": "02_evidence_sot",
+      "title": "Single-Source-of-Truth Synthesis",
+      "mode": "A1+A3",
+      "job": "Separate conventional vs unconventional patterns with citations (<=3k tok).",
+      "contract": "02_evidence_sot/CONTEXT.md",
+      "check": "02_evidence_sot/out/check.md"
+    },
+    {
+      "order": 3,
+      "id": "03_creative_engines",
+      "title": "6-Engine Creative Synthesis Lab",
+      "mode": "A1",
+      "job": "First-Principles Inversion, TRIZ, Biomimicry, Event Storming/VSM, Wardley, Blue Ocean ERRC.",
+      "contract": "03_creative_engines/CONTEXT.md",
+      "check": "03_creative_engines/out/check.md"
+    },
+    {
+      "order": 4,
+      "id": "04_scoring_0_1000",
+      "title": "0-1000 Criteria Rubric & Prior Scoring",
+      "mode": "A1",
+      "job": "Score 100 criteria (0-10 each -> 0-1000) with Beta priors & epsilon=0.10 guard.",
+      "contract": "04_scoring_0_1000/CONTEXT.md",
+      "check": "04_scoring_0_1000/out/check.md"
+    },
+    {
+      "order": 5,
+      "id": "05_process_map_truth",
+      "title": "10-Layer Map & Solid-vs-Dotted Truth Law",
+      "mode": "A1",
+      "job": "Generate Excalidraw v2 map: SOLID=10/10 verified, DOTTED=0-9/10 honest gap.",
+      "contract": "05_process_map_truth/CONTEXT.md",
+      "check": "05_process_map_truth/out/check.md"
+    },
+    {
+      "order": 6,
+      "id": "06_red_team_scenarios",
+      "title": "Adversarial Red-Team & 100 Scenarios",
+      "mode": "A1",
+      "job": "Block prompt injection, redirects, TTL expiry, tamper, and run 100 scenario checks.",
+      "contract": "06_red_team_scenarios/CONTEXT.md",
+      "check": "06_red_team_scenarios/out/check.md"
+    },
+    {
+      "order": 7,
+      "id": "07_ralph_loop_pro",
+      "title": "Ralph Loop Pro Fresh-Context Queue",
+      "mode": "A1",
+      "job": "Maintain read-only PRD.md, append-only progress.txt, and strict prompt.md.",
+      "contract": "07_ralph_loop_pro/CONTEXT.md",
+      "check": "07_ralph_loop_pro/out/check.md"
+    },
+    {
+      "order": 8,
+      "id": "08_jev_visual_qa",
+      "title": "System-1 Jev & Visual QA Gate",
+      "mode": "A2",
+      "job": "Run optional typed Jev / hosted Jev Image checks; fail closed without faking verdicts.",
+      "contract": "08_jev_visual_qa/CONTEXT.md",
+      "check": "08_jev_visual_qa/out/check.md"
+    },
+    {
+      "order": 9,
+      "id": "09_gate_d_release",
+      "title": "Human Gate-D & Release Close",
+      "mode": "HUMAN_GATE",
+      "job": "Pause with send_executed=false until explicit SEAL_APPROVE; update STATE.md & ledger.",
+      "contract": "09_gate_d_release/CONTEXT.md",
+      "check": "09_gate_d_release/out/check.md"
+    }
+  ]
+}

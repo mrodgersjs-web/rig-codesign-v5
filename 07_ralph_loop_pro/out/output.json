@@ -1,0 +1,12 @@
+{
+  "gate_d": {
+    "send_executed": false,
+    "status": "DRAFT_ONLY_AWAITING_APPROVAL"
+  },
+  "goal": "public v1 workflow",
+  "layer": "07_ralph_loop_pro",
+  "mode": "A1",
+  "order": 7,
+  "prev_hash": "c5895bf4d2ba82359b1dbea2cc7fe6e6408c3b187e644d2c3729a965ec7fc165",
+  "sha256": "b0eb66861c527cbf4ca64b871e66e0b8b7ae9f8c3a901b33cabcccfadd137586"
+}

@@ -1,0 +1,6 @@
+profile: quiet
+request_changes_workflow: true
+high_level_summary: true
+poem: false
+review_status: false
+collapse_walkthrough: true

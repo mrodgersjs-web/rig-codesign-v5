@@ -1,0 +1,63 @@
+{
+  "chain": [
+    {
+      "layer": "00_intent_onboarding",
+      "order": 0,
+      "sha256": "e8e927636c61694a"
+    },
+    {
+      "layer": "01_osint_harvest",
+      "order": 1,
+      "sha256": "0aae7f268a06d3e5"
+    },
+    {
+      "layer": "02_evidence_sot",
+      "order": 2,
+      "sha256": "f4340c92a5da1081"
+    },
+    {
+      "layer": "03_creative_engines",
+      "order": 3,
+      "sha256": "a84851b25f6bd09d"
+    },
+    {
+      "layer": "04_scoring_0_1000",
+      "order": 4,
+      "sha256": "8e4260c3c3821b78"
+    },
+    {
+      "layer": "05_process_map_truth",
+      "order": 5,
+      "sha256": "3fced1d4d3dbc6d9"
+    },
+    {
+      "layer": "06_red_team_scenarios",
+      "order": 6,
+      "sha256": "c5895bf4d2ba8235"
+    },
+    {
+      "layer": "07_ralph_loop_pro",
+      "order": 7,
+      "sha256": "b0eb66861c527cbf"
+    },
+    {
+      "layer": "08_jev_visual_qa",
+      "order": 8,
+      "sha256": "4faed3e6e783e277"
+    },
+    {
+      "layer": "09_gate_d_release",
+      "order": 9,
+      "sha256": "0d1afac48d2445fa"
+    }
+  ],
+  "final_hash": "0d1afac48d2445fa952e950b07aab1f8ca8ad53e66e1d7e0810fcdf09cf86095",
+  "gate_d": {
+    "send_executed": false,
+    "status": "DRAFT_ONLY_AWAITING_APPROVAL"
+  },
+  "goal": "public v1 workflow",
+  "layers_executed": 10,
+  "ok": true,
+  "schema_version": "rig.codesign_v5.run_receipt.v1"
+}

@@ -1,0 +1,12 @@
+{
+  "gate_d": {
+    "send_executed": false,
+    "status": "DRAFT_ONLY_AWAITING_APPROVAL"
+  },
+  "goal": "public v1 workflow",
+  "layer": "00_intent_onboarding",
+  "mode": "A1",
+  "order": 0,
+  "prev_hash": "genesis",
+  "sha256": "e8e927636c61694ae49a22fb89c056afe8735ff52adf5d1060f1a2c42be43f69"
+}

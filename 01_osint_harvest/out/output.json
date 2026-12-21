@@ -1,0 +1,12 @@
+{
+  "gate_d": {
+    "send_executed": false,
+    "status": "DRAFT_ONLY_AWAITING_APPROVAL"
+  },
+  "goal": "public v1 workflow",
+  "layer": "01_osint_harvest",
+  "mode": "A1",
+  "order": 1,
+  "prev_hash": "e8e927636c61694ae49a22fb89c056afe8735ff52adf5d1060f1a2c42be43f69",
+  "sha256": "0aae7f268a06d3e553405444c1b10658206b32b1ab5e746147de8eaef13bccfa"
+}

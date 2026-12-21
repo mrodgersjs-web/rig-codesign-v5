@@ -1,0 +1,12 @@
+{
+  "gate_d": {
+    "send_executed": false,
+    "status": "DRAFT_ONLY_AWAITING_APPROVAL"
+  },
+  "goal": "public v1 workflow",
+  "layer": "08_jev_visual_qa",
+  "mode": "A2",
+  "order": 8,
+  "prev_hash": "b0eb66861c527cbf4ca64b871e66e0b8b7ae9f8c3a901b33cabcccfadd137586",
+  "sha256": "4faed3e6e783e2778980fd6b0a4a9424080dbb6d39ec9f8e3cd80b4cfb13356d"
+}

@@ -1,0 +1,20 @@
+{
+  "engines": [
+    "first_principles_inversion",
+    "triz_contradiction_resolver",
+    "biomimicry_lateral_transfer",
+    "event_storming_vsm_cutter",
+    "wardley_commodity_arbitrage",
+    "blue_ocean_errc"
+  ],
+  "gate_d": {
+    "send_executed": false,
+    "status": "DRAFT_ONLY_AWAITING_APPROVAL"
+  },
+  "goal": "public v1 workflow",
+  "layer": "03_creative_engines",
+  "mode": "A1",
+  "order": 3,
+  "prev_hash": "f4340c92a5da10819c0456072e727fe2b850c9969f7e1612455cfbc07a6f5489",
+  "sha256": "a84851b25f6bd09d6c8449823a0ab4433078f856e57c157b8ada5a200bf2dfc7"
+}
